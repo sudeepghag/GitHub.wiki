@@ -74,3 +74,10 @@ $ git checkout release1
 Switched to a new branch 'release1'
 branch 'release1' set up to track 'origin/release1'.
 ```
+
+> update file locally, commit and push to the branch on github
+```
+git add index.html
+git commit -m "updated file index.html"
+git push origin release1
+```

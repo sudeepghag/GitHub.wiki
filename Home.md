@@ -18,4 +18,5 @@ PS C:\WINDOWS\system32> ssh-add c:/Users/sudee/.ssh/id_ed25519_sgevm
 Identity added: c:/Users/sudee/.ssh/id_ed25519_sgevm (sudeep.ghag.ext@gmail.com)
 ```
 #### add public key to GitHub online account
+https://github.com/settings/keys
 

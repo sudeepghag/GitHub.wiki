@@ -27,3 +27,21 @@ Identity added: c:/Users/sudee/.ssh/id_ed25519_sgevm (sudeep.ghag.ext@gmail.com)
 #### add public key to GitHub online account
 https://github.com/settings/keys
 
+#### ISSUE/ERROR
+```
+git clone -v --progress git@github.com:sgevm/hello-world.git
+Cloning into 'hello-world'...
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+```
+#### Solution
+The solution is to edit or create ~/.ssh/config to contain the following:
+```
+Host github.com
+  HostName github.com
+  User git
+  IdentityFile ~/.ssh/{{github-key}}
+```

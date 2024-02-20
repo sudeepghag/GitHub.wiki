@@ -1,5 +1,4 @@
 # Setup
-
 ***
 
 #### connecting with ssh key
@@ -43,4 +42,35 @@ Host github.com
   HostName github.com
   User git
   IdentityFile ~/.ssh/{{github-key}}
+```
+
+# Commands
+***
+> clone github repository
+```
+git clone git@github.com:sgevm/hello-world.git
+```
+> add file locally, commit and push to github
+```
+git add index.html
+git commit -m "added file index.html"
+git push origin main
+```
+
+> get & see all branches from GitHub
+```
+$ git branch -a 
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/main
+  remotes/origin/release1
+
+
+```
+
+> checkout & switch to branch
+```
+$ git checkout release1
+Switched to a new branch 'release1'
+branch 'release1' set up to track 'origin/release1'.
 ```
